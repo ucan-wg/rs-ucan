@@ -1,6 +1,7 @@
 //! Top-level Varsig envelope.
 
 pub mod payload_tag;
+pub mod profile;
 
 use alloc::vec::Vec;
 use core::{fmt, marker::PhantomData};
